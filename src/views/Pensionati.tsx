@@ -91,7 +91,7 @@ const Pensionati: React.FC = () => {
                             <ShieldCheck className="w-16 h-16 text-secondary mb-8" />
                             <h2 className="text-3xl lg:text-4xl font-bold text-primary mb-8 leading-tight">Sicurezza per te e per i tuoi eredi</h2>
                             <p className="text-xl text-gray-600 leading-relaxed mb-8">
-                                Molti pensionati temono di lasciare debiti. Con la Cessione del Quinto Biofinance questo è impossibile. Ogni prestito include obbligatoriamente una <span className="font-bold">Polizza Rischio Vita</span>.
+                                Molti pensionati temono di lasciare debiti. Con la Cessione del Quinto Biofinance questo è impossibile. Ogni prestito include <span className="font-bold">copertura assicurativa a garanzia del debito contratto obbligatoria per legge</span>.
                             </p>
                             <div className="bg-primary/5 p-8 rounded-3xl border border-primary/10 flex items-start gap-4">
                                 <Heart className="w-8 h-8 text-secondary shrink-0" />

@@ -21,7 +21,7 @@ const PensionatiOver80: React.FC = () => {
         {
             icon: <HandHeart className="w-8 h-8 text-secondary" />,
             title: "Assicurazione Vita: La tua tranquillità",
-            content: <>Il timore più grande è lasciare un debito ai propri cari. Con la Cessione del Quinto questo rischio è azzerato. La polizza <span className="font-bold">Rischio Vita è obbligatoria e inclusa nel TAEG</span>. In caso di premorienza, il debito residuo viene estinto dalla compagnia assicurativa. Né il coniuge, né i figli dovranno versare un euro. È una garanzia di serenità totale.</>
+            content: <>Il timore più grande è lasciare un debito ai propri cari. Con la Cessione del Quinto questo rischio è azzerato. <span className="font-bold">Copertura assicurativa a garanzia del debito contratto obbligatoria per legge</span>, inclusa nel TAEG. In caso di premorienza, il debito residuo viene estinto dalla compagnia assicurativa. Né il coniuge, né i figli dovranno versare un euro. È una garanzia di serenità totale.</>
         }
     ];
 

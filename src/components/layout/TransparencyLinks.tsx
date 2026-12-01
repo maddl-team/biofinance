@@ -6,7 +6,7 @@ const TransparencyLinks: React.FC = () => {
         {
             title: "Tabella Tassi Usura",
             subtitle: "Trimestre di riferimento",
-            url: "https://www.fidesspa.com/it/content/usura",
+            url: "https://www.fidesspa.com/it/trasparenza",
             icon: Scale,
         },
         {

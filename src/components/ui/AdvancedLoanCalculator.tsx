@@ -202,9 +202,6 @@ const AdvancedLoanCalculator: React.FC = () => {
                         <ArrowRight className="ml-3 w-6 h-6 transition-transform group-hover:translate-x-1" />
                     </button>
 
-                    <div className="mt-6 flex items-center justify-center gap-4 text-[10px] text-gray-400 font-medium uppercase tracking-wider">
-                        <span className="flex items-center gap-1">< Calculator className="w-3 h-3" /> Zero Spese Istruttoria</span>
-                    </div>
                 </>
             ) : !isSuccess ? (
                 <form onSubmit={handleSubmit} className="space-y-6">

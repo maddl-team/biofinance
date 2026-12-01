@@ -143,7 +143,7 @@ const ForzeArmate: React.FC = () => {
                                     <ShieldCheck className="w-16 h-16 text-secondary mb-8" />
                                     <h3 className="text-3xl font-bold mb-6 text-white">Tassi Agevolati e Convenzioni</h3>
                                     <p className="text-xl text-white/80 leading-relaxed mb-8">
-                                        Grazie alla stabilità del tuo impiego statale, il rischio credito è prossimo allo zero. Questo ci permette di applicare <span className="font-bold">tassi TAN e TAEG ai minimi di mercato</span>, spesso inferiori a quelli proposti dalle banche generaliste. Inoltre, l'assicurazione "Rischio Vita e Impiego" (obbligatoria) ha costi estremamente ridotti per la tua categoria.
+                                        Grazie alla stabilità del tuo impiego statale, il rischio credito è prossimo allo zero. Questo ci permette di applicare <span className="font-bold">tassi TAN e TAEG ai minimi di mercato</span>, spesso inferiori a quelli proposti dalle banche generaliste. Inoltre, la copertura assicurativa a garanzia del debito contratto obbligatoria per legge ha costi estremamente ridotti per la tua categoria.
                                     </p>
                                     <div className="inline-flex items-center gap-2 text-secondary font-black tracking-widest uppercase text-sm">
                                         <TrendingDown className="w-5 h-5" />
