@@ -70,7 +70,7 @@ const CalcoloCessioneDelQuinto: React.FC = () => {
                             </div>
                             <h3 className="text-2xl font-bold text-primary"><span className="font-bold">Il Coefficiente Assicurativo (Età)</span></h3>
                             <p className="text-gray-600 leading-relaxed">
-                                Più sei giovane, meno incide il costo della copertura assicurativa a garanzia del debito contratto obbligatoria per legge.
+                                Più sei giovane, meno incide il costo della copertura assicurativa obbligatoria per legge a garanzia del debito residuo.
                             </p>
                         </div>
 

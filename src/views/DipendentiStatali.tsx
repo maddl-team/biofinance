@@ -61,7 +61,7 @@ const DipendentiStatali: React.FC = () => {
         {
             icon: <ShieldCheck className="w-8 h-8" />,
             title: <span className="font-bold">Credito Garantito:</span>,
-            desc: "Grazie alla solidità dello Stato come datore di lavoro, la copertura assicurativa a garanzia del debito contratto obbligatoria per legge ha un costo irrisorio, lasciando più \"netto ricavo\" a te."
+            desc: "Grazie alla solidità dello Stato come datore di lavoro, la copertura assicurativa obbligatoria per legge ha un costo irrisorio, lasciando più \"netto ricavo\" a te."
         }
     ];
 

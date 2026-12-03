@@ -37,7 +37,7 @@ const FAQ: React.FC<FAQProps> = ({
     const defaultFaqs: FAQItem[] = [
         {
             question: "Che cos'è esattamente la Cessione del Quinto?",
-            answer: "La Cessione del Quinto è una forma di prestito personale non finalizzato garantito dalla busta paga o dalla pensione. La rata mensile viene trattenuta direttamente dal datore di lavoro o dall'ente pensionistico e non può mai superare il 20% (un quinto) dell'importo netto mensile percepito. È regolamentata per legge e include copertura assicurativa a garanzia del debito contratto obbligatoria per legge."
+            answer: "La Cessione del Quinto è una forma di prestito personale non finalizzato garantito dalla busta paga o dalla pensione. La rata mensile viene trattenuta direttamente dal datore di lavoro o dall'ente pensionistico e non può mai superare il 20% (un quinto) dell'importo netto mensile percepito. È regolamentata per legge e prevede una copertura assicurativa obbligatoria per legge, a garanzia del debito residuo in caso di decesso del finanziato, secondo le condizioni previste dalla polizza."
         },
         {
             question: "Posso richiedere un prestito a Biofinance se sono segnalato in CRIF?",

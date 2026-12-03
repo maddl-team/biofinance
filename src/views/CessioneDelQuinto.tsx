@@ -176,7 +176,7 @@ const CessioneDelQuinto: React.FC = () => {
                                     </div>
                                     <div>
                                         <h4 className="font-bold text-primary text-lg"><span className="font-bold">Assicurazione Inclusa per Legge</span></h4>
-                                        <p className="text-gray-600">Copertura assicurativa a garanzia del debito contratto obbligatoria per legge. Sei tutelato tu, ed è tutelata la tua famiglia.</p>
+                                        <p className="text-gray-600">La Cessione del Quinto prevede una copertura assicurativa obbligatoria per legge, a garanzia del debito residuo in caso di decesso del finanziato, secondo le condizioni previste dalla polizza. Sei tutelato tu, ed è tutelata la tua famiglia.</p>
                                     </div>
                                 </div>
                                 <div className="flex gap-4">
@@ -275,7 +275,7 @@ const CessioneDelQuinto: React.FC = () => {
                     },
                     {
                         question: <span className="font-bold">Cosa succede se perdo il lavoro o cambio azienda?</span>,
-                        answer: <><span className="font-bold"></span> In caso di cambio azienda, la Cessione del Quinto viene "trasferita" sul nuovo stipendio (notificando il nuovo datore di lavoro). In caso di licenziamento o perdita del lavoro, il debito viene coperto prelevando dal TFR maturato. Se il TFR non basta, interviene la copertura assicurativa a garanzia del debito contratto obbligatoria per legge, che potrebbe poi rivalersi sul debitore una volta rioccupato.</>
+                        answer: <><span className="font-bold"></span> In caso di cambio azienda, la Cessione del Quinto viene "trasferita" sul nuovo stipendio (notificando il nuovo datore di lavoro). In caso di licenziamento o perdita del lavoro, il debito viene coperto prelevando dal TFR maturato. Se il TFR non basta, interviene la copertura assicurativa obbligatoria prevista dal contratto, che potrebbe poi rivalersi sul debitore una volta rioccupato.</>
                     },
                     {
                         question: <span className="font-bold">Ho già altri prestiti in corso, posso fare la Cessione?</span>,
